@@ -1,0 +1,13 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="red">#ff0000</color>
+    <color name="green">#00ff00</color>
+    <color name="blue">#0000ff</color>
+    <color name="primary">#1403ab</color>
+    <color name="myPrimary">#1403ab</color>
+    <color name="lighterVariation">#4b48d6</color>
+    <color name="darkerVariation">#000079</color>
+    <color name="complementary">#ab8703</color>
+    <color name="lighterAccent">#5b55ff</color>
+    <color name="darkerAccent">#0d00a6</color>
+</resources>
